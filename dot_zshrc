@@ -60,7 +60,7 @@ bindkey '^H' backward-kill-word
 bindkey '^[[3;5~' kill-word
 
 alias cm="chezmoi"
-alias cat="bat
+alias cat="bat"
 #alias ls="eza --color=always --long --git --no-filesize --icons=always --no-time --no-user --no-permissions"
 #alias ls="eza --color=always --icons=always"
 
