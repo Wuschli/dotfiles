@@ -25,10 +25,10 @@ export NVM_DIR="$HOME/.nvm"
 alias docker-compose='docker compose'
 alias cm="chezmoi"
 
-if command -v bat &> /dev/null
-then
-	alias cat="bat --color=always"
-fi
+#if command -v bat &> /dev/null
+#then
+#	alias cat="bat --color=always"
+#fi
 
 # init oh my posh
 eval "$(oh-my-posh init bash --config ~/oh-my-posh/theme.omp.yaml)"
